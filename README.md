@@ -58,13 +58,13 @@ The proposed solution aims to:
 
 ## Proposed Success Measures
 
-| Measure                                                       |   Proposed target |
-| ------------------------------------------------------------- | ----------------: |
-| First-time-right application completeness                     |               88% |
-| Median initial review time                                    | 1.5 business days |
-| Eligible status changes communicated within one business day  |               95% |
-| Material decisions and overrides with required audit evidence |              100% |
-| Reduction in duplicated manual field entry                    |               50% |
+| Measure | Assumed baseline | Proposed target | How measured |
+|---|---:|---:|---|
+| First-time-right application completeness | 62% | 88% | Applications passing intake validation without rework ÷ total submitted |
+| Median initial review time | 4 business days | 1.5 business days | Submission timestamp to first reviewer decision, from workflow logs |
+| Eligible status changes communicated within one business day | 70% | 95% | Notifications sent within 1 business day ÷ eligible status changes |
+| Material decisions and overrides with required audit evidence | 80% | 100% | Sampled decisions with complete audit trail ÷ sample size |
+| Reduction in duplicated manual field entry | Baseline field count | 50% reduction | Fields re-keyed per application, before and after, from the process map |
 
 These are proposed scenario targets. Baselines, definitions and targets require business validation and approval. They are not achieved results.
 
