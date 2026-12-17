@@ -142,5 +142,5 @@ The repository is organised by project workstream:
 
 **Yvonne Obi**
 
-Business Analysis | IT Project Management | Digital Transformation | Business Operations | Data Analytics
+Business Analysis | IT Project Management |Business Operations | Data Analytics
 
